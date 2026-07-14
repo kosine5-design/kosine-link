@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>KOSINE</title>
+<!-- =====================================================================
+     KOSINE — LINK IN BIO
+     Deploy: drag this folder to app.netlify.com/drop -> copy the URL ->
+     paste it as your Instagram bio link. Update buttons anytime by editing
+     the href="" values below, then re-drag to Netlify.
+     TO ADD a new product link (Power Hour, Masterclass): copy a <a class="btn">
+     block and paste in its Stripe URL + label. Search "ADD MORE HERE".
+     ===================================================================== -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root{--gold:#D4AF37;--black:#0A0A0A;--panel:#161410;--cream:#F4EFE2;--dim:#B9B2A0}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--black);color:var(--cream);font-family:'Inter',system-ui,sans-serif;min-height:100vh;
+       background-image:radial-gradient(60vw 40vw at 50% -5%,rgba(212,175,55,.12),transparent 60%)}
+  .wrap{max-width:480px;margin:0 auto;padding:48px 22px 64px;text-align:center}
+  .mono{width:96px;height:96px;border-radius:50%;margin:0 auto 18px;
+        background:radial-gradient(circle at 32% 28%,#fff8e6,#e7ce7a 32%,#8a6d20);
+        display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-size:44px;color:#3a2e0d}
+  h1{font-family:'Fraunces',serif;font-weight:600;font-size:2rem;letter-spacing:.02em}
+  .tag{color:var(--gold);font-size:12px;letter-spacing:.28em;text-transform:uppercase;margin-top:6px}
+  .lede{color:var(--dim);font-size:14px;margin:14px auto 30px;max-width:34ch;line-height:1.6}
+  .btn{display:block;background:var(--panel);border:1px solid rgba(212,175,55,.35);border-radius:14px;
+       padding:17px 20px;margin:12px 0;color:var(--cream);text-decoration:none;font-weight:600;font-size:15px;
+       transition:all .15s;position:relative}
+  .btn:hover{border-color:var(--gold);transform:translateY(-1px)}
+  .btn .price{color:var(--gold);font-weight:600;margin-left:6px}
+  .btn .sub{display:block;color:var(--dim);font-weight:400;font-size:12px;margin-top:3px;letter-spacing:.02em}
+  .gold{background:linear-gradient(100deg,#f3e6b8,var(--gold));color:#191300;border:none}
+  .gold .sub{color:#5a4a12}
+  .foot{color:var(--dim);font-size:11px;letter-spacing:.16em;text-transform:uppercase;margin-top:34px}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="mono">K</div>
+    <h1>KOSINE</h1>
+    <div class="tag">Producer · Professor · House of Palacios</div>
+    <p class="lede">9x Grammy-nominated. The intern never graduates. Work with me below.</p>
+
+    <a class="btn gold" href="https://skool.com/internz-academy">Join Internz Academy<span class="sub">Learn how the hits really get made</span></a>
+
+    <a class="btn" href="https://book.stripe.com/00w8wP6Rudod3cT7fbfAc00">Book a Consult<span class="price">$300</span><span class="sub">45 minutes with me. The first door to working together.</span></a>
+
+    <a class="btn" href="https://buy.stripe.com/00w28rcbO2JzeVBgPLfAc02">Power Hour<span class="price">$500</span><span class="sub">60 minutes, deep dive: pick my whole brain</span></a>
+
+    <a class="btn" href="https://buy.stripe.com/28EbJ15Nq3NDcNtczvfAc01">Start a Project<span class="price">$1,000</span><span class="sub">Production deposit, applies to your project</span></a>
+
+
+    <div class="foot">Own your tools. Own your data. Own your destiny.</div>
+  </div>
+</body>
+</html>
